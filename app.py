@@ -1,1 +1,1 @@
-print('Hello from Python App')
+print('Hello from CircleCI\!')
